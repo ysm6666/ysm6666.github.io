@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>YSM · Technical Artist</title>
+  <link rel="stylesheet" href="vendor/katex.min.css">
+  <link rel="stylesheet" href="vendor/github-dark.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap">
+    <a class="signature" href="#"><strong>YSM</strong><small>Technical Artist</small></a>
+    <nav><a href="#featured">精选项目</a><a href="#gallery">渲染实验</a><a href="#journal">技术笔记</a><a id="github" hidden target="_blank" rel="noopener">GitHub ↗</a></nav>
+  </header>
+  <main class="wrap">
+    <div id="home">
+      <section id="featured">
+        <div class="heading"><h2>精选项目 <small>Featured Projects</small></h2>
+          <div class="projectArrows" hidden><span id="projectCount" aria-live="polite"></span><button id="previousProject" aria-label="上一个精选项目">←</button><button id="nextProject" aria-label="下一个精选项目">→</button></div>
+        </div>
+        <div id="hero">
+          <div id="scene"></div>
+          <article><div class="eyebrow"></div><h1></h1><p></p><a id="openFeatured" class="primary">查看项目　↗</a></article>
+          <div class="bar"><div class="choices" id="frames"></div><div class="player"><span id="counter"></span><button id="play" type="button">播放图集</button></div></div>
+        </div>
+        <div id="projects" aria-label="选择精选项目" role="group"></div>
+      </section>
+      <section id="gallery">
+        <div class="heading"><h2>渲染实验 <small>Rendering Lab</small></h2><div class="tabs" id="filter"></div></div>
+        <div class="cards"></div>
+      </section>
+      <section id="journal">
+        <div class="heading"><h2>技术笔记 <small>Field Notes</small></h2><input type="search" id="search" placeholder="搜索标题、正文或分类" aria-label="搜索笔记"></div>
+        <div class="journalLayout">
+          <aside aria-labelledby="topicTitle">
+            <h3 id="topicTitle">主题分类</h3>
+            <div id="categoryNav"></div>
+          </aside>
+          <div class="results">
+            <div class="line">
+              <span id="matches" class="dim" aria-live="polite"></span>
+              <div class="kindPicker">
+                <h3><label for="kindFilter">文章类型</label></h3>
+                <select id="kindFilter"><option value="">全部类型</option></select>
+              </div>
+            </div>
+            <div id="entries"></div>
+            <div id="pagination" aria-label="笔记分页"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <section id="page" hidden></section>
+  </main>
+  <footer class="wrap"><div><span id="credit"></span><p id="bio"></p></div><a id="contact" hidden></a><button type="button" id="top">返回顶部 ↑</button></footer>
+  <dialog id="zoom" aria-label="放大图片"><button aria-label="关闭大图">×</button><img alt=""></dialog>
+  <script src="vendor/markdown-it.min.js"></script>
+  <script src="vendor/katex.min.js"></script>
+  <script src="vendor/texmath.js"></script>
+  <script src="vendor/highlight.min.js"></script>
+  <script src="vendor/glsl.min.js"></script>
+  <script src="reader.js"></script>
+  <script src="works.js"></script>
+  <script src="gallery.js"></script>
+</body>
+</html>
